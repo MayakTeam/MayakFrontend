@@ -86,7 +86,7 @@ export function LoginPage() {
 
       <div className="w-full max-w-sm space-y-6">
         <div className="flex flex-col items-center text-center">
-          <img src="/logo.svg" alt="Mayak" className="h-16 w-16" />
+          <img src="/logo.png" alt="Mayak" className="h-16 w-16" />
           <h1 className="mt-4 text-xl font-semibold tracking-tight text-slate-950 dark:text-slate-50">
             MayakDefect
           </h1>

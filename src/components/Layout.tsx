@@ -43,7 +43,7 @@ export function Layout() {
             to="/reports"
             className="flex items-center gap-2.5 font-semibold tracking-tight text-slate-950 transition-opacity hover:opacity-85 dark:text-slate-50"
           >
-            <img src="/logo.svg" alt="Mayak" className="h-8 w-8" />
+            <img src="/logo.png" alt="Mayak" className="h-8 w-8" />
             <span className="text-base">MayakDefect</span>
           </Link>
 
